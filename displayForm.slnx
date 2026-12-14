@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/Элементы решения/">
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="displayForm/TutorApp.Form.csproj" />
+  <Project Path="SystemEntities/TutorApp.Entities.csproj" />
+  <Project Path="TutorApp.Data/TutorApp.Data.csproj" />
+  <Project Path="TutorApp.Services/TutorApp.Services.csproj" />
+</Solution>
